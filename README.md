@@ -4,10 +4,14 @@
 
 ## 🌐 Connect with me
 
-[![Instagram](https://skillicons.dev/icons?i=instagram)](rushikesh_samudre05)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rishikeshsamudre1L@gmail.com)
 
-## 🛠️ Languages and Tools
+## 🛠️ Languages and Tools## 🌐 Connect with me
+
+<a href="https://instagram.com/rushikesh_samudre05">
+  <img src="https://skillicons.dev/icons?i=instagram" width="30" />
+</a> **@rushikesh_samudre05**
+
+📧 **rishikeshsamudre1@gmail.com**
 
 [![My Skills](https://skillicons.dev/icons?i=python,git,vscode)](https://python.dev)
 
