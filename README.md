@@ -1,6 +1,7 @@
 # Hi 👋, I'm Rushikesh Samudre
 
 🎓 I am an Engineering Student.
+
  🐍Learning python.
 ## 🌐 Connect with me
 
