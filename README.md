@@ -4,9 +4,6 @@
 
 ## 🌐 Connect with me
 
-
-## 🛠️ Languages and Tools## 🌐 Connect with me
-
 <a href="https://instagram.com/rushikesh_samudre05">
   <img src="https://skillicons.dev/icons?i=instagram" width="30" />
 </a> **rushikesh_samudre05**
