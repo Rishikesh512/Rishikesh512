@@ -10,7 +10,7 @@
 </a> **rushikesh_samudre05**
 9579420010
 
-📧 **rishikeshsamudre1@gmail.com**
+📧  **rishikeshsamudre1@gmail.com**
 
 [![My Skills](https://skillicons.dev/icons?i=python,git,vscode)](https://python.dev)
 
